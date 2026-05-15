@@ -470,6 +470,12 @@ O sistema:
 - Processa tudo localmente
 - OCR totalmente offline
 
+# Atualizar Sistema
+
+- git add .
+- git commit -m "atualização"
+- git push
+
 ---
 
 # Autor
